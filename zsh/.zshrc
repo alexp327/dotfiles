@@ -70,7 +70,11 @@ ZSH_THEME=""
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git zsh-syntax-highlighting web-search)
+plugins=(git zsh-syntax-highlighting vi-mode)
+
+VI_MODE_SET_CURSOR=true                      # beam cursor in insert mode, block in normal mode
+VI_MODE_RESET_PROMPT_ON_MODE_CHANGE=true     # redraw the prompt when the mode changes
+KEYTIMEOUT=1                                 # make Esc respond almost instantly (default is 0.4s)
 
 source $ZSH/oh-my-zsh.sh
 
