@@ -24,9 +24,10 @@ $conda\
 [](fg:sapphire bg:lavender)\
 $time\
 [ ](fg:lavender)\
+$character\
 $cmd_duration\
 $line_break\
-$character"""
+[❯ ](bold fg:green)"""
 
 palette = 'catppuccin_mocha'
 
@@ -151,12 +152,13 @@ disabled = false
 
 [character]
 disabled = false
-success_symbol = '[❯](bold fg:green)'
-error_symbol = '[❯](bold fg:red)'
-vimcmd_symbol = '[❮](bold fg:green)'
-vimcmd_replace_one_symbol = '[❮](bold fg:lavender)'
-vimcmd_replace_symbol = '[❮](bold fg:lavender)'
-vimcmd_visual_symbol = '[❮](bold fg:yellow)'
+format = "$symbol"
+success_symbol = '[](fg:green)[I](bold fg:crust bg:green)[](fg:green)'
+error_symbol = '[](fg:red)[I](bold fg:crust bg:red)[](fg:red)'
+vimcmd_symbol = '[](fg:mauve)[N](bold fg:crust bg:mauve)[](fg:mauve)'
+vimcmd_replace_one_symbol = '[](fg:lavender)[R](bold fg:crust bg:lavender)[](fg:lavender)'
+vimcmd_replace_symbol = '[](fg:lavender)[R](bold fg:crust bg:lavender)[](fg:lavender)'
+vimcmd_visual_symbol = '[](fg:yellow)[V](bold fg:crust bg:yellow)[](fg:yellow)'
 
 [cmd_duration]
 show_milliseconds = true
